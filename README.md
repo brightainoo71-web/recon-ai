@@ -31,7 +31,7 @@ An AI-powered B2B SaaS engine that automates invoice line-item extraction, cross
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open [https://recon-ai-khaki.vercel.app/](https://recon-ai-khaki.vercel.app/) in your browser.
 
 ---
 
